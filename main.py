@@ -187,7 +187,7 @@ elif operaçao == "2":
     resultado = valor / 1.609
     print(f"resultado: {resultado:.2f} ºf")
 
-elif operacao == "3":
+elif operaçao == "3":
     resultado = valor / 5.93
     print(f"resultado: {resultado:.2f} ºf")
 
@@ -197,4 +197,4 @@ elif operacao == "3":
 
         print("ola, mundo!")
 
-        contador = contador + 1 
+        contador = contador + 1
