@@ -1,13 +1,18 @@
-idade = int(input("qual a sua idade: "))
-altura = float(input("qual a sua altura: "))
+num1 = float(input("primeiro numero: "))
+operacao = input("operaçao (+, -, *, /): ")
+num2 = float(input("segundo numero: "))
 
-if idade <4:
-    print("entrada gratuita! precisa de acompanhante!")
-elif idade <= 12 and altura >= 1.20:
-    print("meia-entrada infantil. pode ir em todos os brinquedos!")
-elif idade <= 12 and altura < 1.20:
-    print("meia-entrada infantil. apenas brinquedos para crianças!")
-elif idade >= 13 and idade <= 64:
-    print("entrada inteira!")
-else:
-    print("entrada gratuita para idosos (65+)!")
+match operacao:
+    case "+":
+        print(f"resultado: {num1 + num2}")
+    case "-":
+        print(f"resutado: {num1 - num2}")
+    case "*":
+        print(f"resultado: {num1 * num2}")
+    case "/":
+        if num2 != 0:
+            print(f"resultado: {num1 / num2}")
+        else:
+            print("erro: divisao por zero!")
+    case _:
+        print("operaçao invalida!")
