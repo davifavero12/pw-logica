@@ -1,5 +1,4 @@
-def saudacao():
-    print("ola")
-    print("tudo bem?")
-saudacao()
-saudacao()
+def saudacao(nome):
+    print(f"ola {nome}!!")
+
+saudacao("dudu")
