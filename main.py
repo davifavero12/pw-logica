@@ -3,7 +3,7 @@ tabuleiro = [["", "", ""], ["", "", "",] ["", "", ""]]
 def mostrar(tabuleiro):
     print()
     for i, linha in enumerate(tabuleiro):
-        print(f"{linha[0]} | {linha[1]} | {linha[2]}")
+        print(f"{linha[0]} | {linha[1]} | {linha[2]} ")
         if i < 2:
             print("---+---+---")
     print()
@@ -55,6 +55,7 @@ while True:
 
     jogador = "o" if jogador == "x" else "x"
 
+    
     resposta = input("jogar de novo? (s/n): ")
     if resposta.lower() != "s":
         print("obrigado por jogar!")
